@@ -115,9 +115,6 @@ streamlit run app.py
 
 ```text
 alzheimer-research-rag/
-├── .github/
-│   ├── ISSUE_TEMPLATE/      # шаблоны ошибок и улучшений
-│   └── workflows/           # CI-проверка Python
 ├── data/
 │   ├── corpus/              # локальные CSV/JSON, не коммитятся
 │   ├── index/               # FAISS и metadata.json, не коммитятся
