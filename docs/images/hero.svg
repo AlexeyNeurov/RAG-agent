@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Alzheimer Research RAG</title>
+  <desc id="desc">Локальный научный ассистент по литературе о болезни Альцгеймера</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071d29"/>
+      <stop offset="0.55" stop-color="#123f4b"/>
+      <stop offset="1" stop-color="#315d6f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#62e6ce"/>
+      <stop offset="1" stop-color="#a691ff"/>
+    </linearGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="320" rx="28" fill="url(#bg)"/>
+  <circle cx="1090" cy="-25" r="190" fill="#73dfd2" opacity=".09"/>
+  <circle cx="1040" cy="340" r="185" fill="#9b88ef" opacity=".1"/>
+
+  <g transform="translate(72 48)" fill="none" stroke="url(#accent)" stroke-width="4" stroke-linecap="round">
+    <path d="M112 12 C64 12 42 46 48 78 C13 91 12 139 42 155 C25 195 65 226 103 207 C123 230 162 225 174 198 C211 196 226 154 205 129 C229 92 202 54 170 53 C163 24 138 12 112 12Z"/>
+    <path d="M108 34 C82 42 77 67 88 84 M57 91 C82 88 96 103 92 124 M49 158 C70 141 94 151 103 170 M106 205 C96 181 111 160 132 158 M171 54 C145 65 143 87 155 103 M204 127 C177 119 157 136 160 157 M174 198 C171 174 151 163 132 173" opacity=".85"/>
+  </g>
+
+  <g fill="url(#accent)" filter="url(#glow)">
+    <circle cx="160" cy="83" r="7"/><circle cx="121" cy="140" r="7"/>
+    <circle cx="173" cy="205" r="8"/><circle cx="228" cy="151" r="7"/>
+    <circle cx="242" cy="101" r="6"/><circle cx="115" cy="205" r="6"/>
+  </g>
+
+  <text x="330" y="126" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="700">Alzheimer Research RAG</text>
+  <text x="333" y="176" fill="#bff8ed" font-family="Segoe UI, Arial, sans-serif" font-size="23">Scientific retrieval · FAISS · local LLM</text>
+  <rect x="333" y="207" width="510" height="2" fill="url(#accent)" opacity=".75"/>
+  <text x="333" y="246" fill="#d8eff1" font-family="Segoe UI, Arial, sans-serif" font-size="20">Поиск по публикациям с проверяемыми источниками</text>
+</svg>
